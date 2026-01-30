@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Ruli - Belanja Kebutuhan Harian Lebih Mudah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <i class="fas fa-store"></i>
+                <span>Toko Ruli</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="cart-icon" id="cart-toggle">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Sembako Segar & Berkualitas Setiap Hari!</h1>
+                    <p>Penuhi kebutuhan rumah tangga Anda dengan produk pilihan terbaik dan harga yang bersahabat.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn btn-primary">Belanja Sekarang</a>
+                        <a href="#contact" class="btn btn-outline">Lokasi Toko</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fresh Groceries">
+                </div>
+            </div>
+        </section>
+
+        <section class="categories container">
+            <h2 class="section-title">Kategori Unggulan</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Beras & Gandum</h3>
+                </div>
+                <div class="category-card active">
+                    <i class="fas fa-oil-can"></i>
+                    <h3>Minyak Goreng</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-egg"></i>
+                    <h3>Telur & Susu</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-cookie"></i>
+                    <h3>Camilan</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="products container">
+            <div class="section-header">
+                <h2 class="section-title">Produk Terbaru</h2>
+                <div class="filter-btns">
+                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn" data-filter="sembako">Sembako</button>
+                    <button class="filter-btn" data-filter="camilan">Camilan</button>
+                </div>
+            </div>
+            <div class="product-grid" id="product-container">
+                <!-- Products will be injected by JavaScript -->
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Our Store">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">Kenapa Memilih Toko Ruli?</h2>
+                    <p>Kami telah melayani masyarakat selama lebih dari 10 tahun dengan menyediakan barang-barang kebutuhan pokok yang selalu segar dan terjamin kualitasnya. Komitmen kami adalah memberikan harga terbaik dengan pelayanan yang ramah.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check-circle"></i> Stok Selalu Tersedia</li>
+                        <li><i class="fas fa-check-circle"></i> Harga Termurah di Sekitar</li>
+                        <li><i class="fas fa-check-circle"></i> Lokasi Strategis</li>
+                        <li><i class="fas fa-check-circle"></i> Menerima Pesanan via WhatsApp</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <div class="logo">
+                    <i class="fas fa-store"></i>
+                    <span>Toko Ruli</span>
+                </div>
+                <p>Pasar Induk Majalengka, Jawa Barat</p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Navigasi</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Produk</a></li>
+                    <li><a href="#about">Tentang Kami</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Hubungi Kami</h3>
+                <p><i class="fas fa-phone"></i> +62 812-3456-7890</p>
+                <p><i class="fas fa-envelope"></i> info@tokoruli.com</p>
+                <a href="https://wa.me/6281234567890" class="whatsapp-float">
+                    <i class="fab fa-whatsapp"></i> Chat WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Toko Ruli. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <button id="cart-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be injected here -->
+            <p class="empty-msg">Keranjang Anda kosong.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>Total:</span>
+                <span id="cart-total">Rp 0</span>
+            </div>
+            <button class="btn btn-primary btn-block">Checkout via WhatsApp</button>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
